@@ -1,0 +1,9 @@
+{% extends '@Contao/content_element/_base.html.twig' %}
+
+{% block content %}
+    <div class="kpl-tabs" data-kpl-tabs data-label="{{ 'MSC.kplTabs'|trans([], 'contao_default') }}">
+        {% for fragment in nested_fragments %}
+            {{ content_element(fragment) }}
+        {% endfor %}
+    </div>
+{% endblock %}

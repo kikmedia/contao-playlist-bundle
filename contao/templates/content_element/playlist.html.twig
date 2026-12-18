@@ -1,0 +1,57 @@
+{% extends '@Contao/content_element/_base.html.twig' %}
+{% use '@Contao/component/_figure.html.twig' %}
+
+{% block content %}
+    {% if tracks is empty %}
+        <p>{{ 'MSC.kplEmpty'|trans([], 'contao_default') }}</p>
+    {% else %}
+        {% set player_attributes = attrs()
+            .addClass('kpl')
+            .set('data-kpl', true)
+            .set('data-title', playlist_title)
+            .set('data-label-play', 'MSC.kplPlay'|trans([], 'contao_default'))
+            .set('data-label-pause', 'MSC.kplPause'|trans([], 'contao_default'))
+            .set('data-label-next', 'MSC.kplNext'|trans([], 'contao_default'))
+            .set('data-label-previous', 'MSC.kplPrevious'|trans([], 'contao_default'))
+            .set('data-label-seek', 'MSC.kplSeek'|trans([], 'contao_default'))
+            .mergeWith(player_attributes|default)
+        %}
+        <div{{ player_attributes }}>
+            <div class="kpl-stage">
+                {% if cover %}
+                    <div class="kpl-cover">
+                        {% with {figure: cover} %}{{ block('figure_component') }}{% endwith %}
+                    </div>
+                {% endif %}
+            </div>
+            <ol class="kpl-list">
+                {% for track in tracks %}
+                    {% do csp_source('media-src', track.src) %}
+                    {% block track %}
+                        <li class="kpl-track">
+                            <div class="kpl-info">
+                                <span class="kpl-title">{{ track.title }}</span>
+                                {% if track.subtitle %}
+                                    <span class="kpl-subtitle">{{ track.subtitle }}</span>
+                                {% endif %}
+                            </div>
+                            <audio controls preload="none" src="{{ track.src }}"></audio>
+                        </li>
+                    {% endblock %}
+                {% endfor %}
+            </ol>
+        </div>
+    {% endif %}
+{% endblock %}
+
+{% block style %}
+    {% add 'kikmedia_playlist_css' to stylesheets %}
+        <link rel="stylesheet" href="{{ asset('playlist.css', 'kikmedia_playlist') }}">
+    {% endadd %}
+{% endblock %}
+
+{% block script %}
+    {% add 'kikmedia_playlist_js' to body %}
+        <script src="{{ asset('playlist.js', 'kikmedia_playlist') }}" defer></script>
+    {% endadd %}
+{% endblock %}

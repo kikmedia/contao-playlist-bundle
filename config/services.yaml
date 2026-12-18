@@ -1,0 +1,7 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    Kikmedia\PlaylistBundle\Controller\:
+        resource: '../src/Controller/'
