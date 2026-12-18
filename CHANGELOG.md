@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unveröffentlicht]
+
+- Contao 6 erlaubt (`contao/core-bundle ^5.7 || ^6.0`), genutzte Symfony-Komponenten in `composer.json` eingetragen
+- GitHub Actions: Prüfung gegen Contao 5.7 und 6.0 auf PHP 8.3 bis 8.5
+
 ## [0.1.0] - 2026-12-18
 
 Erste Veröffentlichung.

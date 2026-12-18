@@ -2,7 +2,7 @@
 
 Audio-Playlists für Contao mit eigenem Player: keine externen Dienste, keine Cookies, kein JavaScript-Framework.
 
-> **Status: frühe Version.** Im Einsatz auf einer Contao-5.7-Seite, noch nicht auf anderen Versionen getestet.
+> **Status: frühe Version.** Im Einsatz auf einer Contao-5.7-Seite. Für Contao 6 gibt es einen automatischen Test, aber noch keinen Praxiseinsatz.
 
 ## Funktionen
 
@@ -16,7 +16,7 @@ Audio-Playlists für Contao mit eigenem Player: keine externen Dienste, keine Co
 
 ## Voraussetzungen
 
-PHP 8.3 oder neuer, Contao 5.7. Contao 6 wird nach einem Test ergänzt.
+Contao 5.7 mit PHP 8.3 oder neuer, Contao 6.0 mit PHP 8.4 oder neuer. Beide Versionen werden bei jedem Push in GitHub Actions geprüft.
 
 ## Installation
 

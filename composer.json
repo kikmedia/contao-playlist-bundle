@@ -1,7 +1,7 @@
 {
     "name": "kikmedia/contao-playlist-bundle",
     "type": "contao-bundle",
-    "description": "Audio-Playlists für Contao 5.7: eigener, barrierearmer MP3-Player ohne externe Dienste und ohne Cookies.",
+    "description": "Audio-Playlists für Contao 5.7 und 6: eigener, barrierearmer MP3-Player ohne externe Dienste und ohne Cookies.",
     "keywords": ["contao", "audio", "mp3", "player", "playlist"],
     "license": "LGPL-3.0-or-later",
     "homepage": "https://github.com/kikmedia/contao-playlist-bundle",
@@ -17,7 +17,11 @@
     },
     "require": {
         "php": "^8.3",
-        "contao/core-bundle": "^5.7"
+        "contao/core-bundle": "^5.7 || ^6.0",
+        "symfony/dependency-injection": "^6.4 || ^7.0 || ^8.0",
+        "symfony/filesystem": "^6.4 || ^7.0 || ^8.0",
+        "symfony/http-foundation": "^6.4 || ^7.0 || ^8.0",
+        "symfony/http-kernel": "^6.4 || ^7.0 || ^8.0"
     },
     "require-dev": {
         "contao/manager-plugin": "^2.13"

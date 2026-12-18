@@ -1,0 +1,34 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { php: '8.3', contao: '5.7.*' }
+          - { php: '8.4', contao: '5.7.*' }
+          - { php: '8.4', contao: '6.0.*' }
+          - { php: '8.5', contao: '6.0.*' }
+    name: PHP ${{ matrix.php }} / Contao ${{ matrix.contao }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          tools: composer:v2
+
+      - run: composer validate --strict
+
+      - run: composer require "contao/core-bundle:${{ matrix.contao }}" --no-interaction --no-progress --with-all-dependencies
+
+      - run: find src config contao -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - run: php tests/php/smoke.php
