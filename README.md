@@ -4,6 +4,8 @@ Audio-Playlists für Contao mit eigenem Player: keine externen Dienste, keine Co
 
 > **Status: frühe Version.** Im Einsatz auf einer Contao-5.7-Seite. Für Contao 6 gibt es einen automatischen Test, aber noch keinen Praxiseinsatz.
 
+![Der Player im Frontend: Play-Knopf, Fortschrittsbalken, Titelliste und rundes Bild](docs/player.png)
+
 ## Funktionen
 
 - Inhaltselement **Playlist**: Dateien wählen und per Ziehen sortieren
@@ -39,6 +41,10 @@ php vendor/bin/contao-console contao:migrate
 2. In den Metadaten der Datei Titel und Bildunterschrift eintragen.
 3. Inhaltselement **Playlist** anlegen, die Überschrift wird zum Namen des Reiters.
 4. Für Reiter zuerst **Playlists mit Reitern** anlegen und die Playlists darin.
+
+![Das Inhaltselement Playlist im Backend: Audiodateien, Bild zur Playlist und Template](docs/backend.png)
+
+Im Backend wählst du die Audiodateien und optional ein Bild, das rund neben dem Play-Knopf erscheint. Den Alternativtext des Bildes pflegst du in den Metadaten der Datei.
 
 ## Anpassen
 
