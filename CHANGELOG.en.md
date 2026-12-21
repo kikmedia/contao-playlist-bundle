@@ -2,7 +2,7 @@
 
 [Deutsch](CHANGELOG.md) · **English**
 
-## [Unreleased]
+## [0.2.2] - 2026-12-21
 
 - English README and changelog, bilingual SECURITY.md, bilingual description in `composer.json`
 
