@@ -4,3 +4,5 @@ parameters:
         - src
         - contao/dca
         - tests/php
+    universalObjectCratesClasses:
+        - Contao\Model
