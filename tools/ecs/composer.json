@@ -1,12 +1,13 @@
 {
     "name": "kikmedia/contao-playlist-bundle-ecs",
     "type": "project",
-    "description": "Nur für die Codeprüfung, wird nicht mit dem Bundle ausgeliefert.",
+    "description": "Nur f\u00fcr die Codepr\u00fcfung, wird nicht mit dem Bundle ausgeliefert.",
     "require": {
         "contao/easy-coding-standard": "^6.0"
     },
     "config": {
         "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
             "contao/manager-plugin": false
         }
     }

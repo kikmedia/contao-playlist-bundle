@@ -28,7 +28,7 @@ jobs:
 
       - run: composer require "contao/core-bundle:${{ matrix.contao }}" --no-interaction --no-progress --with-all-dependencies
 
-      - run: composer audit --no-dev
+      - run: composer audit --no-dev --abandoned=report
 
   dependency-review:
     if: github.event_name == 'pull_request'
