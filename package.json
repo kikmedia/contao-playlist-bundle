@@ -1,0 +1,14 @@
+{
+    "name": "contao-playlist-bundle-tools",
+    "private": true,
+    "description": "Nur für die JavaScript-Prüfung, wird nicht mit dem Bundle ausgeliefert.",
+    "scripts": {
+        "lint": "eslint public/playlist.js"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.0",
+        "eslint": "^10.0.0",
+        "globals": "^17.0.0"
+    },
+    "type": "module"
+}

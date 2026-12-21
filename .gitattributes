@@ -5,3 +5,10 @@
 /docs export-ignore
 /tests export-ignore
 /.github export-ignore
+/tools export-ignore
+/ecs.php export-ignore
+/phpstan.neon.dist export-ignore
+/eslint.config.js export-ignore
+/package.json export-ignore
+/package-lock.json export-ignore
+/SECURITY.md export-ignore

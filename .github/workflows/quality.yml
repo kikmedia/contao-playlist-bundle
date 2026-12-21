@@ -1,0 +1,55 @@
+name: Code-Qualität
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ecs:
+    runs-on: ubuntu-latest
+    name: Coding Standard (ECS)
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          tools: composer:v2
+
+      - run: composer install --working-dir=tools/ecs --no-interaction --no-progress
+
+      - run: tools/ecs/vendor/bin/ecs check --config ecs.php
+
+  phpstan:
+    runs-on: ubuntu-latest
+    name: PHPStan
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          tools: composer:v2, phpstan
+
+      - run: composer require "contao/core-bundle:5.7.*" --no-interaction --no-progress --with-all-dependencies
+
+      - run: phpstan analyse --no-progress --configuration phpstan.neon.dist
+
+  javascript:
+    runs-on: ubuntu-latest
+    name: ESLint
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run lint

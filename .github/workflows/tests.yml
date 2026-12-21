@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   smoke:
     runs-on: ubuntu-latest
@@ -32,3 +35,19 @@ jobs:
       - run: find src config contao -name '*.php' -print0 | xargs -0 -n1 php -l
 
       - run: php tests/php/smoke.php
+
+  player:
+    runs-on: ubuntu-latest
+    name: Player im Browser
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+
+      - run: pip install playwright && playwright install --with-deps chromium
+
+      - run: python3 tests/js/player_test.py
