@@ -3,7 +3,7 @@
     "type": "project",
     "description": "Nur f\u00fcr die Codepr\u00fcfung, wird nicht mit dem Bundle ausgeliefert.",
     "require": {
-        "contao/easy-coding-standard": "^6.0"
+        "contao/easy-coding-standard": "^8.0"
     },
     "config": {
         "allow-plugins": {
