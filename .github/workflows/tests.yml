@@ -21,7 +21,7 @@ jobs:
           - { php: '8.5', contao: '6.0.*' }
     name: PHP ${{ matrix.php }} / Contao ${{ matrix.contao }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: shivammathur/setup-php@v2
         with:
@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     name: Player im Browser
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
