@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unveröffentlicht]
+
+- Prüfungen in GitHub Actions: PHPStan, ECS (Contao-Regeln), ESLint, Composer-Audit, CodeQL, Browsertest des Players; Dependabot und SECURITY.md
+
 ## [0.2.0] - 2026-12-18
 
 - Contao 6 erlaubt (`contao/core-bundle ^5.7 || ^6.0`), genutzte Symfony-Komponenten in `composer.json` eingetragen

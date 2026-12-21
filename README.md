@@ -1,5 +1,7 @@
 # Contao Playlist-Bundle
 
+[![Tests](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/tests.yml/badge.svg)](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/tests.yml) [![Code-Qualität](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/quality.yml/badge.svg)](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/quality.yml) [![Sicherheit](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/security.yml/badge.svg)](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/security.yml)
+
 Audio-Playlists für Contao mit eigenem Player: keine externen Dienste, keine Cookies, kein JavaScript-Framework.
 
 > **Status: frühe Version.** Im Einsatz auf einer Contao-5.7-Seite. Für Contao 6 gibt es einen automatischen Test, aber noch keinen Praxiseinsatz.
@@ -55,6 +57,10 @@ Farben über CSS-Variablen:
 ```
 
 Die Templates `content_element/playlist` und `content_element/playlist_tabs` lassen sich wie üblich überschreiben.
+
+## Qualität und Sicherheit
+
+Bei jedem Push laufen in GitHub Actions: Tests gegen Contao 5.7 und 6.0, PHPStan, Coding Standard (ECS mit den Contao-Regeln), ESLint, Composer-Audit und CodeQL. Dependabot hält Actions und Werkzeuge aktuell. Sicherheitslücken bitte nach [SECURITY.md](SECURITY.md) melden.
 
 ## Tests
 
