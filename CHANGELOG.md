@@ -1,8 +1,9 @@
 # Changelog
 
-## [Unveröffentlicht]
+## [0.2.1] - 2026-12-21
 
 - Prüfungen in GitHub Actions: PHPStan, ECS (Contao-Regeln), ESLint, Composer-Audit, CodeQL, Browsertest des Players; Dependabot und SECURITY.md
+- README mit Screenshots von Player und Backend
 
 ## [0.2.0] - 2026-12-18
 
