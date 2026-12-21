@@ -1,5 +1,11 @@
 # Changelog
 
+**Deutsch** · [English](CHANGELOG.en.md)
+
+## [Unveröffentlicht]
+
+- Englische Fassungen von README und Changelog, zweisprachige SECURITY.md, zweisprachige Beschreibung in der `composer.json`
+
 ## [0.2.1] - 2026-12-21
 
 - Prüfungen in GitHub Actions: PHPStan, ECS (Contao-Regeln), ESLint, Composer-Audit, CodeQL, Browsertest des Players; Dependabot und SECURITY.md

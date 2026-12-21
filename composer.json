@@ -1,8 +1,14 @@
 {
     "name": "kikmedia/contao-playlist-bundle",
     "type": "contao-bundle",
-    "description": "Audio-Playlists für Contao 5.7 und 6: eigener, barrierearmer MP3-Player ohne externe Dienste und ohne Cookies.",
-    "keywords": ["contao", "audio", "mp3", "player", "playlist"],
+    "description": "Audio playlists for Contao 5.7 and 6: custom, accessible MP3 player without external services or cookies. / Audio-Playlists für Contao: eigener, barrierearmer MP3-Player ohne externe Dienste und ohne Cookies.",
+    "keywords": [
+        "contao",
+        "audio",
+        "mp3",
+        "player",
+        "playlist"
+    ],
     "license": "LGPL-3.0-or-later",
     "homepage": "https://github.com/kikmedia/contao-playlist-bundle",
     "authors": [

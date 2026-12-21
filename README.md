@@ -1,5 +1,7 @@
 # Contao Playlist-Bundle
 
+**Deutsch** · [English](README.en.md)
+
 [![Tests](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/tests.yml/badge.svg)](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/tests.yml) [![Code-Qualität](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/quality.yml/badge.svg)](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/quality.yml) [![Sicherheit](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/security.yml/badge.svg)](https://github.com/kikmedia/contao-playlist-bundle/actions/workflows/security.yml)
 
 Audio-Playlists für Contao mit eigenem Player: keine externen Dienste, keine Cookies, kein JavaScript-Framework.
@@ -17,6 +19,7 @@ Audio-Playlists für Contao mit eigenem Player: keine externen Dienste, keine Co
 - Bedienung per Tastatur, Media Session API für Sperrbildschirm und Kopfhörer
 - Ohne JavaScript bleiben die Audio-Elemente des Browsers
 - Twig-Templates
+- Texte im Backend und im Player auf Deutsch und Englisch
 
 ## Voraussetzungen
 
