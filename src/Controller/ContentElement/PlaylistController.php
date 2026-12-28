@@ -71,7 +71,6 @@ class PlaylistController extends AbstractContentElementController
         }
 
         $metadata = $item->getExtraMetadata()->getLocalized()?->getDefault();
-
         $title = $metadata?->getTitle() ?: str_replace(['_', '-'], ' ', pathinfo($item->getName(), PATHINFO_FILENAME));
 
         return [
