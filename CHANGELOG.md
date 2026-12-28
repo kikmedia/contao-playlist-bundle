@@ -2,7 +2,7 @@
 
 **Deutsch** · [English](CHANGELOG.en.md)
 
-## [0.2.3] - 2026-12-28
+## [0.2.4] - 2026-12-28
 
 - Cover wird mit 320 × 320 Pixeln statt 480 × 480 erzeugt (kleinere Dateien, reicht für die Anzeige bis etwa 160 Pixel bei doppelter Pixeldichte)
 
