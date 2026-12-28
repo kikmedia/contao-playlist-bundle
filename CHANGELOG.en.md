@@ -2,6 +2,10 @@
 
 [Deutsch](CHANGELOG.md) · **English**
 
+## [Unreleased]
+
+- The cover is generated at 320 × 320 pixels instead of 480 × 480 (smaller files, enough for display up to about 160 pixels at double pixel density)
+
 ## [0.2.2] - 2026-12-21
 
 - English README and changelog, bilingual SECURITY.md, bilingual description in `composer.json`

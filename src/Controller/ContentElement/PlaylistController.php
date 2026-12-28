@@ -47,7 +47,7 @@ class PlaylistController extends AbstractContentElementController
         $headline = StringUtil::deserialize($model->headline, true);
 
         $cover = $model->playlistCover
-            ? $this->studio->createFigureBuilder()->fromUuid($model->playlistCover)->setSize([480, 480, 'crop'])->buildIfResourceExists()
+            ? $this->studio->createFigureBuilder()->fromUuid($model->playlistCover)->setSize([320, 320, 'crop'])->buildIfResourceExists()
             : null;
 
         $template->set('tracks', $tracks);
