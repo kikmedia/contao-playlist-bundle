@@ -27,16 +27,10 @@ Contao 5.7 mit PHP 8.3 oder neuer, Contao 6.0 mit PHP 8.4 oder neuer. Beide Vers
 
 ## Installation
 
-Das Paket ist noch nicht auf Packagist. Bis dahin per Git-Repository, in der `composer.json` des Projekts:
-
-```json
-"repositories": [
-    { "type": "vcs", "url": "https://github.com/kikmedia/contao-playlist-bundle" }
-]
-```
+Das Paket liegt auf [Packagist](https://packagist.org/packages/kikmedia/contao-playlist-bundle). Im Contao Manager unter „Pakete“ nach `kikmedia/contao-playlist-bundle` suchen und installieren, oder per Composer:
 
 ```bash
-composer require kikmedia/contao-playlist-bundle:dev-main
+composer require kikmedia/contao-playlist-bundle
 php vendor/bin/contao-console contao:migrate
 ```
 
